@@ -8,3 +8,9 @@ Menu principal:
 * [Diagrama de classe](https://github.com/henriquebiagini/projetointegrador2/wiki/Diagrama--de-Classe)
 * [Desenvolvimento - model DAO](https://github.com/henriquebiagini/projetointegrador2/wiki/Desenvolvimento-Model---DAO)
 * [Desenvolvimento - Controller login](https://github.com/henriquebiagini/projetointegrador2/wiki/Desenvolvimento-Controller---Login)
+
+## Documento de saída
+![Documento de saída](http://oi63.tinypic.com/t0p7p4.jpg)
+
+## Entrada no estoque
+![Entrada de estoque](http://oi67.tinypic.com/zv6dq8.jpg)
