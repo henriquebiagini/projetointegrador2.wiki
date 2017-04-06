@@ -10,4 +10,5 @@ Menu principal:
 * [Desenvolvimento - Controller login](https://github.com/henriquebiagini/projetointegrador2/wiki/Desenvolvimento-Controller---Login)
 
 ## Imagem do diagrama
+![Diagrama de classe](https://1drv.ms/i/s!ApdJHrHj4gg6jKdBEzh5zmR32MLjgA)
 
